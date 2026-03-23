@@ -1,3 +1,4 @@
+// Esto es una prueba de merge como explicación
 const loginForm = document.getElementById("login-form");
 const loginMessage = document.getElementById("login-message");
 
